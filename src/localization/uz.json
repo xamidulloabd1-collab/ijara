@@ -1,0 +1,182 @@
+{
+  "brand": "ijara.",
+  "nav": {
+    "discover": "Qidirish", "map": "Xarita", "saved": "Sevimlilar",
+    "compare": "Taqqoslash", "messages": "Xabarlar", "owners": "Egalar",
+    "telegram": "Telegram", "settings": "Sozlamalar",
+    "tenant": "Ijarachi", "owner": "Mulk egasi"
+  },
+  "hero": {
+    "eyebrow": "Yangi makon. Yangi imkoniyatlar.",
+    "title1": "O‘zga mos", "title2": "makonni", "title3": "toping.",
+    "subtitle": "Sizga mos joy. Sizga mos narx. O‘zbekistondagi ijara uy-joylarining tanlangan to‘plami — ilhomlantiradigan makonlar, tushunarli narxlar, ishonchli qidiruv.",
+    "cta": "E’lonlarni ko‘rish", "mapCta": "Xaritani ochish",
+    "featured": "Tanlangan namuna", "featuredTitle": "Zamonaviy villa, Toshkent",
+    "card1Title": "Qidirish", "card1Desc": "45+ shaharda 120+ real e’lon",
+    "card2Title": "Xarita", "card2Desc": "Interaktiv xarita, taxminiy joylashuv",
+    "card3Title": "Telegram", "card3Desc": "To‘liq funksiyali bot simulyatori",
+    "footer": "IjaraBot · Startup 023/040 · Xayoliy demo · Mahalliy ma’lumotlar"
+  },
+  "search": {
+    "location": "Joylashuv", "category": "Kategoriya", "budget": "Byudjet (UZS)",
+    "locationPh": "Toshkent, Samarqand…", "categoryPh": "Kvartira, ofis…",
+    "budgetPh": "10 000 000 gacha", "cta": "Qidirish"
+  },
+  "discover": {
+    "title": "E’lonlarni kashf eting", "searchPh": "Sarlavha, shahar, tavsif…",
+    "allCategories": "Barcha kategoriyalar", "allRegions": "Barcha viloyatlar",
+    "allCities": "Barcha shaharlar", "maxPrice": "Maksimal narx",
+    "sortNewest": "Eng yangi", "sortPriceAsc": "Narx: arzon → qimmat",
+    "sortPriceDesc": "Narx: qimmat → arzon", "sortAreaDesc": "Maydon: katta avval",
+    "clear": "Filtrlarni tozalash", "found": "ta e’lon topildi",
+    "mapView": "Xarita ko‘rinishi", "saveSearch": "Qidiruvni saqlash",
+    "saveSearchPh": "Nom kiriting…", "save": "Saqlash",
+    "savedToast": "Qidiruv saqlandi", "empty": "Hech narsa topilmadi",
+    "clearAllConfirm": "Barcha filtrlarni tozalash?"
+  },
+  "property": {
+    "about": "Tavsif", "characteristics": "Xususiyatlar", "amenities": "Qulayliklar",
+    "area": "Maydon", "city": "Shahar", "district": "Tuman",
+    "rooms": "Xonalar", "bedrooms": "Yotoqxonalar", "bathrooms": "Hammomlar",
+    "furnishing": "Jihozlanish", "deposit": "Depozit", "commission": "Komissiya",
+    "minDuration": "Minimal muddat", "months": "oy", "perPeriod": "/",
+    "back": "Orqaga", "sample": "NAMUNA", "saved": "Saqlangan", "save": "Saqlash",
+    "compare": "Taqqoslash", "calculate": "Ijara narxini hisoblash",
+    "requestViewing": "Ko‘rishni so‘rash", "export": "Eksport",
+    "floorPlan": "Qavat rejasi", "virtualTour": "360° Virtual tur",
+    "savedToast": "Sevimlilarga qo‘shildi", "removedToast": "Sevimlilardan olindi",
+    "compareAdded": "Taqqoslashga qo‘shildi", "compareExists": "Allaqachon taqqoslashda",
+    "compareMax": "Maksimum 4 ta", "compareError": "Xatolik",
+    "viewFullScreen": "To‘liq ekranda", "scrollZoom": "Aylantirib kattalashtiring",
+    "dragPan": "Sudrab suring", "dragLook": "Gorizontal sudrab qarang"
+  },
+  "calculator": {
+    "title": "Ijara kalkulyatori", "monthlyRent": "Oylik ijara (UZS)",
+    "duration": "Muddat (oy)", "deposit": "Qaytariladigan depozit",
+    "commission": "Komissiya (bir martalik)", "utilities": "Oylik kommunal to‘lov",
+    "summary": "Xulosa", "totalRent": "Umumiy ijara",
+    "totalUtilities": "Umumiy kommunal", "oneTime": "Bir martalik qaytmaydigan",
+    "refundable": "Qaytariladigan depozit", "initialCash": "Boshlang‘ich naqd pul",
+    "totalCash": "Umumiy naqd oqim", "netExpense": "Sof xarajat (depozit qaytarilsa)",
+    "assumptions": "Qaytariladigan depozit oqimga kiradi, lekin to‘liq qaytarilsa sof xarajatdan olib tashlanadi. Boshlang‘ich pul = 1-oy ijara + kommunal + depozit + komissiya. Bu taxminiy hisob."
+  },
+  "actions": {
+    "confirm": "Tasdiqlash", "cancel": "Bekor qilish", "delete": "O‘chirish",
+    "send": "Yuborish", "reset": "Tozalash", "loading": "Yuklanmoqda…",
+    "back": "Orqaga", "working": "Ishlanmoqda…", "save": "Saqlash"
+  },
+  "saved": {
+    "title": "Saqlangan e’lonlar", "empty": "Hozircha saqlangan e’lonlar yo‘q.",
+    "cta": "E’lonlarni ko‘rish →"
+  },
+  "compare": {
+    "title": "Taqqoslash", "subtitle": "4 tagacha e’lon. Tanlangan:",
+    "attribute": "Xususiyat", "select": "Taqqoslash uchun e’lonlarni tanlang",
+    "price": "Narx", "period": "Davr", "city": "Shahar", "region": "Viloyat",
+    "category": "Kategoriya", "area": "Maydon (m²)", "pricePerM2": "Narx / m²",
+    "rooms": "Xonalar", "bedrooms": "Yotoqxonalar", "furnishing": "Jihozlanish",
+    "deposit": "Depozit", "commission": "Komissiya", "minDuration": "Min. muddat",
+    "amenities": "Qulayliklar", "status": "Holat"
+  },
+  "viewings": {
+    "title": "Ko‘rish so‘rovlari", "property": "E’lon", "date": "Sana",
+    "start": "Boshlanish", "end": "Tugash", "request": "So‘rash",
+    "existing": "Mavjud ko‘rishlar", "empty": "Hozircha ko‘rishlar yo‘q.",
+    "selectProp": "E’lon va sana tanlang", "conflict": "Bu vaqt band",
+    "confirmed": "Mahalliy tasdiqlandi", "cancelled": "Bekor qilindi",
+    "requested": "Mahalliy so‘rov yaratildi", "confirm": "Tasdiqlash",
+    "cancel": "Bekor qilish", "unknown": "Noma’lum e’lon",
+    "statusRequested": "So‘ralgan", "statusConfirmed": "Tasdiqlangan",
+    "statusCancelled": "Bekor qilingan", "statusCompleted": "Yakunlangan",
+    "statusRescheduled": "Qayta rejalashtirilgan", "statusDeclined": "Rad etilgan"
+  },
+  "messages": {
+    "title": "Xabarlar", "subtitle": "Mahalliy simulyatsiya — tashqi yuborish yo‘q",
+    "conversations": "Suhbatlar", "startNew": "Yangi suhbat",
+    "select": "Suhbatni tanlang", "typePh": "Xabar yozing…",
+    "empty": "Hozircha suhbatlar yo‘q.", "sent": "Xabar yuborildi (simulyatsiya)",
+    "autoReply": "Rahmat! Tez orada javob beraman. (Avto-javob, demo)",
+    "unknown": "Noma’lum e’lon"
+  },
+  "owner": {
+    "title": "Mening portfelim", "new": "+ Yangi e’lon", "analytics": "Analitika",
+    "calendar": "Kalendar", "import": "Import", "totalProps": "Jami e’lonlar",
+    "available": "Mavjud", "owners": "Mulk egalari", "viewings": "Ko‘rishlar",
+    "yourListings": "Sizning e’lonlaringiz", "export": "Eksport",
+    "analyticsTitle": "Portfel analitikasi", "byCategory": "Kategoriya bo‘yicha",
+    "byCity": "Shahar bo‘yicha", "byStatus": "Holat bo‘yicha",
+    "savedByUsers": "Foydalanuvchilar saqlagan", "favoriteActions": "Jami sevimli amallar",
+    "newTitle": "Yangi e’lon", "publish": "Mahalliy e’lon qilish",
+    "titleLabel": "Sarlavha", "descLabel": "Tavsif", "categoryLabel": "Kategoriya",
+    "cityLabel": "Shahar", "regionLabel": "Viloyat", "areaLabel": "Maydon (m²)",
+    "latLabel": "Kenglik", "lngLabel": "Uzunlik", "rentLabel": "Oylik ijara",
+    "depositLabel": "Depozit", "commissionLabel": "Komissiya",
+    "roomsLabel": "Xonalar", "bedroomsLabel": "Yotoqxonalar", "bathroomsLabel": "Hammomlar",
+    "titleShort": "Sarlavha juda qisqa", "descShort": "Tavsif juda qisqa",
+    "publishedToast": "E’lon mahalliy e’lon qilindi"
+  },
+  "map": {
+    "title": "Xarita", "schematic": "Sxematik xarita · taxminiy joylashuv (oflayn)",
+    "available": "Mavjud", "selected": "Tanlangan", "results": "Natijalar",
+    "noResults": "Natijalar yo‘q", "listView": "Ro‘yxat ko‘rinishi"
+  },
+  "bot": {
+    "title": "Telegram Simulyatori",
+    "subtitle": "Mahalliy simulyatsiya — haqiqiy Telegram API ga ulanmagan",
+    "placeholder": "Buyruq yoki javob…", "reset": "Sessiyani tozalash",
+    "resetToast": "Sessiya tozalandi. /start",
+    "welcome": "Salom! Men IjaraBot 🤖\n\nBuyruqlar:\n/start — boshlash\n/search — qidiruv\n/properties — barcha e’lonlar\n/saved — sevimlilar\n/calculator — kalkulyator\n/viewings — ko‘rishlar\n/help — yordam"
+  },
+  "settings": {
+    "title": "Sozlamalar", "appearance": "Ko‘rinish", "theme": "Mavzu",
+    "backup": "Zaxira nusxa",
+    "backupDesc": "Barcha mahalliy ma’lumotlarni JSON fayl sifatida eksport qiling.",
+    "createBackup": "Zaxira yaratish", "restore": "Tiklash",
+    "restoreDesc": "JSON zaxira faylidan tiklang. \"Merge\" qo‘shadi, \"Replace\" tozalab tiklaydi.",
+    "mergeMode": "Merge rejimi", "replaceMode": "Replace rejimi",
+    "danger": "Xavfli zona", "dangerDesc": "Barcha mahalliy demo ma’lumotlarni o‘chirish.",
+    "clearAll": "Barcha ma’lumotni o‘chirish", "working": "Ishlanmoqda…",
+    "backupCreated": "Zaxira yaratildi", "restored": "Tiklandi",
+    "cleared": "Barcha ma’lumot tozalandi", "confirmClear": "Ishonchingiz komilmi? Bu barcha e’lonlar, sevimlilar, ko‘rishlarni o‘chiradi."
+  },
+  "notifications": {
+    "title": "Bildirishnomalar", "markAll": "Barchasini o‘qilgan deb belgilash",
+    "empty": "Hozircha bildirishnomalar yo‘q.", "allRead": "Barchasi o‘qilgan deb belgilandi"
+  },
+  "categories": {
+    "apartment": "Kvartira", "studio": "Studiya", "private_house": "Xususiy uy",
+    "courtyard_house": "Hovli uy", "villa": "Villa", "room": "Xona",
+    "office": "Ofis", "shop": "Do‘kon", "retail": "Savdo maydoni",
+    "warehouse": "Ombor", "commercial_building": "Tijorat binosi", "coworking": "Coworking"
+  },
+  "statuses": {
+    "draft": "Qoralama", "published": "E’lon qilingan", "available": "Mavjud",
+    "reserved": "Band qilingan", "rented": "Ijaraga berilgan",
+    "paused": "To‘xtatilgan", "archived": "Arxivlangan"
+  },
+  "periods": {
+    "daily": "kunlik", "weekly": "haftalik", "monthly": "oylik", "annual": "yillik"
+  },
+  "furnishing": {
+    "unfurnished": "Jihozlanmagan", "semi": "Qisman jihozlangan", "furnished": "To‘liq jihozlangan"
+  },
+  "import": {
+    "title": "E’lonlarni import qilish",
+    "subtitle": "CSV yoki JSON fayl yuklang. Majburiy ustunlar: title, city, rentalPrice, latitude, longitude. Ixtiyoriy: description, category, region, area, currency, deposit, commission.",
+    "errors": "ta xato", "ready": "ta e’lon import qilishga tayyor",
+    "importBtn": "ta e’lonni import qilish", "imported": "ta e’lon import qilindi",
+    "onlyFormats": "Faqat CSV yoki JSON fayllar qo‘llab-quvvatlanadi"
+  },
+  "calendar": {
+    "title": "Mavjudlik kalendari", "prev": "← Oldingi", "next": "Keyingi →",
+    "allProperties": "Barcha e’lonlar", "blocked": "Band", "confirmed": "Tasdiqlangan ko‘rishlar",
+    "available": "Mavjud", "clickHint": "Har qanday kunni bosib band/mavjud holatini o‘zgartiring.",
+    "viewing": "ko‘rish", "viewings": "ko‘rish"
+  },
+  "export": {
+    "pdf": "PDF", "csv": "CSV", "xlsx": "XLSX",
+    "pdfExported": "PDF eksport qilindi", "csvExported": "CSV eksport qilindi",
+    "xlsxExported": "XLSX eksport qilindi", "noData": "Eksport qilish uchun ma’lumot yo‘q",
+    "footer": "IjaraBot · Xayoliy namuna e’lon · Yaratilgan"
+  }
+}

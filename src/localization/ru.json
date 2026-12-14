@@ -1,0 +1,182 @@
+{
+  "brand": "ijara.",
+  "nav": {
+    "discover": "Поиск", "map": "Карта", "saved": "Избранное",
+    "compare": "Сравнить", "messages": "Сообщения", "owners": "Владельцам",
+    "telegram": "Telegram", "settings": "Настройки",
+    "tenant": "Арендатор", "owner": "Владелец"
+  },
+  "hero": {
+    "eyebrow": "Новое пространство. Новые возможности.",
+    "title1": "Найдите", "title2": "своё", "title3": "пространство.",
+    "subtitle": "Место для вас. Цена для вас. Отобранная коллекция арендного жилья Узбекистана — вдохновляющие пространства, понятные цены, надёжный поиск.",
+    "cta": "Смотреть объявления", "mapCta": "Открыть карту",
+    "featured": "Избранный образец", "featuredTitle": "Современная вилла, Ташкент",
+    "card1Title": "Поиск", "card1Desc": "120+ реальных объявлений в 45+ городах",
+    "card2Title": "Карта", "card2Desc": "Интерактивная карта, приблизительное расположение",
+    "card3Title": "Telegram", "card3Desc": "Полнофункциональный симулятор бота",
+    "footer": "IjaraBot · Startup 023/040 · Вымышленная демо · Локальные данные"
+  },
+  "search": {
+    "location": "Локация", "category": "Категория", "budget": "Бюджет (UZS)",
+    "locationPh": "Ташкент, Самарканд…", "categoryPh": "Квартира, офис…",
+    "budgetPh": "до 10 000 000", "cta": "Найти"
+  },
+  "discover": {
+    "title": "Откройте для себя объявления", "searchPh": "Заголовок, город, описание…",
+    "allCategories": "Все категории", "allRegions": "Все регионы",
+    "allCities": "Все города", "maxPrice": "Максимальная цена",
+    "sortNewest": "Сначала новые", "sortPriceAsc": "Цена: дешёвые → дорогие",
+    "sortPriceDesc": "Цена: дорогие → дешёвые", "sortAreaDesc": "Площадь: большие сначала",
+    "clear": "Сбросить фильтры", "found": "объявлений найдено",
+    "mapView": "Вид карты", "saveSearch": "Сохранить поиск",
+    "saveSearchPh": "Введите название…", "save": "Сохранить",
+    "savedToast": "Поиск сохранён", "empty": "Ничего не найдено",
+    "clearAllConfirm": "Сбросить все фильтры?"
+  },
+  "property": {
+    "about": "Описание", "characteristics": "Характеристики", "amenities": "Удобства",
+    "area": "Площадь", "city": "Город", "district": "Район",
+    "rooms": "Комнаты", "bedrooms": "Спальни", "bathrooms": "Ванные",
+    "furnishing": "Мебель", "deposit": "Депозит", "commission": "Комиссия",
+    "minDuration": "Мин. срок", "months": "мес.", "perPeriod": "/",
+    "back": "Назад", "sample": "ОБРАЗЕЦ", "saved": "Сохранено", "save": "Сохранить",
+    "compare": "Сравнить", "calculate": "Рассчитать стоимость",
+    "requestViewing": "Запросить просмотр", "export": "Экспорт",
+    "floorPlan": "План этажа", "virtualTour": "360° Виртуальный тур",
+    "savedToast": "Добавлено в избранное", "removedToast": "Удалено из избранного",
+    "compareAdded": "Добавлено в сравнение", "compareExists": "Уже в сравнении",
+    "compareMax": "Максимум 4", "compareError": "Ошибка",
+    "viewFullScreen": "На весь экран", "scrollZoom": "Прокрутите для масштаба",
+    "dragPan": "Перетащите для панорамы", "dragLook": "Тяните горизонтально"
+  },
+  "calculator": {
+    "title": "Калькулятор аренды", "monthlyRent": "Месячная аренда (UZS)",
+    "duration": "Срок (мес.)", "deposit": "Возвратный депозит",
+    "commission": "Комиссия (единоразово)", "utilities": "Коммунальные (мес.)",
+    "summary": "Итого", "totalRent": "Всего аренды",
+    "totalUtilities": "Всего коммунальных", "oneTime": "Единоразовые невозвратные",
+    "refundable": "Возвратный депозит", "initialCash": "Первоначальные вложения",
+    "totalCash": "Общий отток", "netExpense": "Чистые расходы (с возвратом депозита)",
+    "assumptions": "Возвратный депозит входит в отток, но вычитается из чистых расходов при полном возврате. Первоначальные вложения = 1-й месяц аренды + коммунальные + депозит + комиссия. Это оценка."
+  },
+  "actions": {
+    "confirm": "Подтвердить", "cancel": "Отмена", "delete": "Удалить",
+    "send": "Отправить", "reset": "Сброс", "loading": "Загрузка…",
+    "back": "Назад", "working": "Работает…", "save": "Сохранить"
+  },
+  "saved": {
+    "title": "Сохранённые объявления", "empty": "Пока нет сохранённых объявлений.",
+    "cta": "Смотреть объявления →"
+  },
+  "compare": {
+    "title": "Сравнение", "subtitle": "До 4 объявлений. Выбрано:",
+    "attribute": "Характеристика", "select": "Выберите объявления для сравнения",
+    "price": "Цена", "period": "Период", "city": "Город", "region": "Регион",
+    "category": "Категория", "area": "Площадь (м²)", "pricePerM2": "Цена / м²",
+    "rooms": "Комнаты", "bedrooms": "Спальни", "furnishing": "Мебель",
+    "deposit": "Депозит", "commission": "Комиссия", "minDuration": "Мин. срок",
+    "amenities": "Удобства", "status": "Статус"
+  },
+  "viewings": {
+    "title": "Запросы на просмотр", "property": "Объявление", "date": "Дата",
+    "start": "Начало", "end": "Конец", "request": "Запросить",
+    "existing": "Существующие просмотры", "empty": "Просмотров пока нет.",
+    "selectProp": "Выберите объявление и дату", "conflict": "Время занято",
+    "confirmed": "Подтверждено локально", "cancelled": "Отменено",
+    "requested": "Локальный запрос создан", "confirm": "Подтвердить",
+    "cancel": "Отмена", "unknown": "Неизвестное объявление",
+    "statusRequested": "Запрошено", "statusConfirmed": "Подтверждено",
+    "statusCancelled": "Отменено", "statusCompleted": "Завершено",
+    "statusRescheduled": "Перенесено", "statusDeclined": "Отклонено"
+  },
+  "messages": {
+    "title": "Сообщения", "subtitle": "Локальная симуляция — без внешней доставки",
+    "conversations": "Диалоги", "startNew": "Новый диалог",
+    "select": "Выберите диалог", "typePh": "Введите сообщение…",
+    "empty": "Пока нет диалогов.", "sent": "Сообщение отправлено (симуляция)",
+    "autoReply": "Спасибо! Скоро отвечу. (Авто-ответ, демо)",
+    "unknown": "Неизвестное объявление"
+  },
+  "owner": {
+    "title": "Мой портфель", "new": "+ Новое объявление", "analytics": "Аналитика",
+    "calendar": "Календарь", "import": "Импорт", "totalProps": "Всего объявлений",
+    "available": "Доступно", "owners": "Владельцы", "viewings": "Просмотры",
+    "yourListings": "Ваши объявления", "export": "Экспорт",
+    "analyticsTitle": "Аналитика портфеля", "byCategory": "По категориям",
+    "byCity": "По городам", "byStatus": "По статусам",
+    "savedByUsers": "Сохранено пользователями", "favoriteActions": "Всего действий избранного",
+    "newTitle": "Новое объявление", "publish": "Опубликовать локально",
+    "titleLabel": "Заголовок", "descLabel": "Описание", "categoryLabel": "Категория",
+    "cityLabel": "Город", "regionLabel": "Регион", "areaLabel": "Площадь (м²)",
+    "latLabel": "Широта", "lngLabel": "Долгота", "rentLabel": "Месячная аренда",
+    "depositLabel": "Депозит", "commissionLabel": "Комиссия",
+    "roomsLabel": "Комнаты", "bedroomsLabel": "Спальни", "bathroomsLabel": "Ванные",
+    "titleShort": "Заголовок слишком короткий", "descShort": "Описание слишком короткое",
+    "publishedToast": "Объявление опубликовано локально"
+  },
+  "map": {
+    "title": "Карта", "schematic": "Схематическая карта · приблизительное расположение (оффлайн)",
+    "available": "Доступно", "selected": "Выбрано", "results": "Результаты",
+    "noResults": "Нет результатов", "listView": "Вид списка"
+  },
+  "bot": {
+    "title": "Симулятор Telegram",
+    "subtitle": "Локальная симуляция — не подключён к реальному Telegram API",
+    "placeholder": "Команда или ответ…", "reset": "Сбросить сессию",
+    "resetToast": "Сессия сброшена. /start",
+    "welcome": "Привет! Я IjaraBot 🤖\n\nКоманды:\n/start — начать\n/search — поиск\n/properties — все объявления\n/saved — избранное\n/calculator — калькулятор\n/viewings — просмотры\n/help — помощь"
+  },
+  "settings": {
+    "title": "Настройки", "appearance": "Внешний вид", "theme": "Тема",
+    "backup": "Резервная копия",
+    "backupDesc": "Экспортируйте все локальные данные в JSON файл.",
+    "createBackup": "Создать резервную копию", "restore": "Восстановить",
+    "restoreDesc": "Восстановить из JSON файла. \"Merge\" добавляет, \"Replace\" очищает и восстанавливает.",
+    "mergeMode": "Режим Merge", "replaceMode": "Режим Replace",
+    "danger": "Опасная зона", "dangerDesc": "Очистить все локальные демо-данные.",
+    "clearAll": "Очистить все данные", "working": "Работает…",
+    "backupCreated": "Резервная копия создана", "restored": "Восстановлено",
+    "cleared": "Все данные очищены", "confirmClear": "Вы уверены? Это удалит все объявления, избранное, просмотры."
+  },
+  "notifications": {
+    "title": "Уведомления", "markAll": "Отметить все как прочитанные",
+    "empty": "Уведомлений пока нет.", "allRead": "Все отмечены как прочитанные"
+  },
+  "categories": {
+    "apartment": "Квартира", "studio": "Студия", "private_house": "Частный дом",
+    "courtyard_house": "Дом с двором", "villa": "Вилла", "room": "Комната",
+    "office": "Офис", "shop": "Магазин", "retail": "Торговая площадь",
+    "warehouse": "Склад", "commercial_building": "Коммерческое здание", "coworking": "Coworking"
+  },
+  "statuses": {
+    "draft": "Черновик", "published": "Опубликовано", "available": "Доступно",
+    "reserved": "Зарезервировано", "rented": "Сдано",
+    "paused": "Приостановлено", "archived": "В архиве"
+  },
+  "periods": {
+    "daily": "ежедневно", "weekly": "еженедельно", "monthly": "ежемесячно", "annual": "ежегодно"
+  },
+  "furnishing": {
+    "unfurnished": "Без мебели", "semi": "Частично с мебелью", "furnished": "Полностью с мебелью"
+  },
+  "import": {
+    "title": "Импорт объявлений",
+    "subtitle": "Загрузите CSV или JSON. Обязательные поля: title, city, rentalPrice, latitude, longitude. Опционально: description, category, region, area, currency, deposit, commission.",
+    "errors": "ошибок", "ready": "объявлений готово к импорту",
+    "importBtn": "импортировать объявлений", "imported": "объявлений импортировано",
+    "onlyFormats": "Поддерживаются только CSV или JSON"
+  },
+  "calendar": {
+    "title": "Календарь доступности", "prev": "← Пред.", "next": "След. →",
+    "allProperties": "Все объявления", "blocked": "Заблокировано", "confirmed": "Подтверждённые просмотры",
+    "available": "Доступно", "clickHint": "Нажмите на день, чтобы переключить блокировку.",
+    "viewing": "просмотр", "viewings": "просмотров"
+  },
+  "export": {
+    "pdf": "PDF", "csv": "CSV", "xlsx": "XLSX",
+    "pdfExported": "PDF экспортирован", "csvExported": "CSV экспортирован",
+    "xlsxExported": "XLSX экспортирован", "noData": "Нет данных для экспорта",
+    "footer": "IjaraBot · Вымышленное объявление · Создано"
+  }
+}

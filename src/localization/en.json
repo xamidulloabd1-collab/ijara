@@ -1,0 +1,182 @@
+{
+  "brand": "ijara.",
+  "nav": {
+    "discover": "Discover", "map": "Map", "saved": "Saved",
+    "compare": "Compare", "messages": "Messages", "owners": "Owners",
+    "telegram": "Telegram", "settings": "Settings",
+    "tenant": "Tenant", "owner": "Owner"
+  },
+  "hero": {
+    "eyebrow": "New space. New possibilities.",
+    "title1": "Find", "title2": "your", "title3": "space.",
+    "subtitle": "The right place. The right price. A curated collection of rental homes across Uzbekistan — inspiring spaces, clear prices, trusted search.",
+    "cta": "Explore listings", "mapCta": "Open map",
+    "featured": "Featured sample", "featuredTitle": "Modern villa, Tashkent",
+    "card1Title": "Discover", "card1Desc": "120+ real listings across 45+ cities",
+    "card2Title": "Map", "card2Desc": "Interactive map, approximate locations",
+    "card3Title": "Telegram", "card3Desc": "Full-featured bot simulator",
+    "footer": "IjaraBot · Startup 023/040 · Fictional demo · Local-only data"
+  },
+  "search": {
+    "location": "Location", "category": "Category", "budget": "Budget (UZS)",
+    "locationPh": "Tashkent, Samarkand…", "categoryPh": "Apartment, office…",
+    "budgetPh": "up to 10,000,000", "cta": "Search"
+  },
+  "discover": {
+    "title": "Discover listings", "searchPh": "Title, city, description…",
+    "allCategories": "All categories", "allRegions": "All regions",
+    "allCities": "All cities", "maxPrice": "Max price",
+    "sortNewest": "Newest first", "sortPriceAsc": "Price: low → high",
+    "sortPriceDesc": "Price: high → low", "sortAreaDesc": "Area: largest first",
+    "clear": "Clear filters", "found": "listings found",
+    "mapView": "Map view", "saveSearch": "Save search",
+    "saveSearchPh": "Enter name…", "save": "Save",
+    "savedToast": "Search saved", "empty": "Nothing found",
+    "clearAllConfirm": "Clear all filters?"
+  },
+  "property": {
+    "about": "About", "characteristics": "Characteristics", "amenities": "Amenities",
+    "area": "Area", "city": "City", "district": "District",
+    "rooms": "Rooms", "bedrooms": "Bedrooms", "bathrooms": "Bathrooms",
+    "furnishing": "Furnishing", "deposit": "Deposit", "commission": "Commission",
+    "minDuration": "Min. duration", "months": "mo", "perPeriod": "/",
+    "back": "Back", "sample": "SAMPLE", "saved": "Saved", "save": "Save",
+    "compare": "Compare", "calculate": "Calculate rental cost",
+    "requestViewing": "Request viewing", "export": "Export",
+    "floorPlan": "Floor plan", "virtualTour": "360° Virtual tour",
+    "savedToast": "Added to saved", "removedToast": "Removed from saved",
+    "compareAdded": "Added to comparison", "compareExists": "Already in comparison",
+    "compareMax": "Max 4", "compareError": "Error",
+    "viewFullScreen": "View full screen", "scrollZoom": "Scroll to zoom",
+    "dragPan": "Drag to pan", "dragLook": "Drag horizontally to look around"
+  },
+  "calculator": {
+    "title": "Rental cost planner", "monthlyRent": "Monthly rent (UZS)",
+    "duration": "Duration (months)", "deposit": "Refundable deposit",
+    "commission": "Commission (one-time)", "utilities": "Monthly utilities",
+    "summary": "Summary", "totalRent": "Total rent",
+    "totalUtilities": "Total utilities", "oneTime": "One-time non-refundable",
+    "refundable": "Refundable deposit", "initialCash": "Initial move-in cash",
+    "totalCash": "Total cash outflow", "netExpense": "Net expense (if deposit returned)",
+    "assumptions": "Refundable deposit is included in cash outflow but subtracted from net expense if fully returned. Initial move-in cash = first month rent + utilities + deposit + commission. Estimate only."
+  },
+  "actions": {
+    "confirm": "Confirm", "cancel": "Cancel", "delete": "Delete",
+    "send": "Send", "reset": "Reset", "loading": "Loading…",
+    "back": "Back", "working": "Working…", "save": "Save"
+  },
+  "saved": {
+    "title": "Saved properties", "empty": "No saved properties yet.",
+    "cta": "Discover properties →"
+  },
+  "compare": {
+    "title": "Property comparison", "subtitle": "Up to 4 properties. Selected:",
+    "attribute": "Attribute", "select": "Select properties to compare",
+    "price": "Price", "period": "Period", "city": "City", "region": "Region",
+    "category": "Category", "area": "Area (m²)", "pricePerM2": "Price / m²",
+    "rooms": "Rooms", "bedrooms": "Bedrooms", "furnishing": "Furnishing",
+    "deposit": "Deposit", "commission": "Commission", "minDuration": "Min. duration",
+    "amenities": "Amenities", "status": "Status"
+  },
+  "viewings": {
+    "title": "Viewing requests", "property": "Property", "date": "Date",
+    "start": "Start", "end": "End", "request": "Request",
+    "existing": "Existing viewings", "empty": "No viewings yet.",
+    "selectProp": "Select property and date", "conflict": "Time is taken",
+    "confirmed": "Confirmed locally", "cancelled": "Cancelled",
+    "requested": "Local request created", "confirm": "Confirm",
+    "cancel": "Cancel", "unknown": "Unknown property",
+    "statusRequested": "Requested", "statusConfirmed": "Confirmed",
+    "statusCancelled": "Cancelled", "statusCompleted": "Completed",
+    "statusRescheduled": "Rescheduled", "statusDeclined": "Declined"
+  },
+  "messages": {
+    "title": "Messages", "subtitle": "Local simulation — no external delivery",
+    "conversations": "Conversations", "startNew": "Start new",
+    "select": "Select a conversation", "typePh": "Type message…",
+    "empty": "No conversations yet.", "sent": "Message sent (simulation)",
+    "autoReply": "Thanks! I'll reply soon. (Auto-reply, demo)",
+    "unknown": "Unknown property"
+  },
+  "owner": {
+    "title": "Property Portfolio", "new": "+ New listing", "analytics": "Analytics",
+    "calendar": "Calendar", "import": "Import", "totalProps": "Total properties",
+    "available": "Available", "owners": "Owner profiles", "viewings": "Viewings",
+    "yourListings": "Your listings", "export": "Export",
+    "analyticsTitle": "Portfolio Analytics", "byCategory": "By category",
+    "byCity": "By city", "byStatus": "By status",
+    "savedByUsers": "Saved by users", "favoriteActions": "Total favorite actions",
+    "newTitle": "New listing", "publish": "Publish locally",
+    "titleLabel": "Title", "descLabel": "Description", "categoryLabel": "Category",
+    "cityLabel": "City", "regionLabel": "Region", "areaLabel": "Area (m²)",
+    "latLabel": "Latitude", "lngLabel": "Longitude", "rentLabel": "Monthly rent",
+    "depositLabel": "Deposit", "commissionLabel": "Commission",
+    "roomsLabel": "Rooms", "bedroomsLabel": "Bedrooms", "bathroomsLabel": "Bathrooms",
+    "titleShort": "Title too short", "descShort": "Description too short",
+    "publishedToast": "Property published locally"
+  },
+  "map": {
+    "title": "Map", "schematic": "Schematic map · approximate positions (offline)",
+    "available": "Available", "selected": "Selected", "results": "Results",
+    "noResults": "No results", "listView": "List view"
+  },
+  "bot": {
+    "title": "Telegram Simulator",
+    "subtitle": "Local simulation — not connected to real Telegram API",
+    "placeholder": "Command or answer…", "reset": "Reset session",
+    "resetToast": "Session reset. /start",
+    "welcome": "Hello! I'm IjaraBot 🤖\n\nCommands:\n/start — begin\n/search — search\n/properties — all listings\n/saved — favorites\n/calculator — calculator\n/viewings — viewings\n/help — help"
+  },
+  "settings": {
+    "title": "Settings", "appearance": "Appearance", "theme": "Theme",
+    "backup": "Backup",
+    "backupDesc": "Export all local data as a JSON file.",
+    "createBackup": "Create backup", "restore": "Restore",
+    "restoreDesc": "Restore from a JSON backup. \"Merge\" adds records, \"Replace\" wipes and restores.",
+    "mergeMode": "Merge mode", "replaceMode": "Replace mode",
+    "danger": "Danger zone", "dangerDesc": "Clear all local demo data.",
+    "clearAll": "Clear all data", "working": "Working…",
+    "backupCreated": "Backup created", "restored": "Restored",
+    "cleared": "All data cleared", "confirmClear": "Are you sure? This will remove all properties, favorites, viewings."
+  },
+  "notifications": {
+    "title": "Notifications", "markAll": "Mark all as read",
+    "empty": "No notifications yet.", "allRead": "All marked as read"
+  },
+  "categories": {
+    "apartment": "Apartment", "studio": "Studio", "private_house": "Private house",
+    "courtyard_house": "Courtyard house", "villa": "Villa", "room": "Room",
+    "office": "Office", "shop": "Shop", "retail": "Retail space",
+    "warehouse": "Warehouse", "commercial_building": "Commercial building", "coworking": "Coworking"
+  },
+  "statuses": {
+    "draft": "Draft", "published": "Published", "available": "Available",
+    "reserved": "Reserved", "rented": "Rented",
+    "paused": "Paused", "archived": "Archived"
+  },
+  "periods": {
+    "daily": "daily", "weekly": "weekly", "monthly": "monthly", "annual": "annual"
+  },
+  "furnishing": {
+    "unfurnished": "Unfurnished", "semi": "Semi-furnished", "furnished": "Furnished"
+  },
+  "import": {
+    "title": "Import properties",
+    "subtitle": "Upload a CSV or JSON file. Required columns: title, city, rentalPrice, latitude, longitude. Optional: description, category, region, area, currency, deposit, commission.",
+    "errors": "errors", "ready": "properties ready to import",
+    "importBtn": "import properties", "imported": "properties imported",
+    "onlyFormats": "Only CSV or JSON files supported"
+  },
+  "calendar": {
+    "title": "Availability Calendar", "prev": "← Prev", "next": "Next →",
+    "allProperties": "All properties", "blocked": "Blocked", "confirmed": "Confirmed viewings",
+    "available": "Available", "clickHint": "Click any day to toggle blocked/available status.",
+    "viewing": "viewing", "viewings": "viewings"
+  },
+  "export": {
+    "pdf": "PDF", "csv": "CSV", "xlsx": "XLSX",
+    "pdfExported": "PDF exported", "csvExported": "CSV exported",
+    "xlsxExported": "XLSX exported", "noData": "No data to export",
+    "footer": "IjaraBot · Sample fictional listing · Generated"
+  }
+}

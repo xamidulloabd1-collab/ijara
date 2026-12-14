@@ -1,0 +1,13 @@
+{
+  "name": "IjaraBot",
+  "short_name": "Ijara",
+  "description": "Sizga mos joy. Sizga mos narx.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E7",
+  "theme_color": "#173C35",
+  "icons": [
+    { "src": "/icons/logo.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icons/logo-compact.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
