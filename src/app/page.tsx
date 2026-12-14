@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Search, MapPin, Home, Wallet } from 'lucide-react';
 import { seedRealWorkspace } from '@/persistence/real-seed';
 import { ThemeToggle } from '@/components/ThemeToggle';
+import { UserMenu } from '@/components/UserMenu';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { Reveal } from '@/components/Reveal';
 import { useT } from '@/i18n/I18nProvider';
@@ -47,6 +48,7 @@ export default function LandingPage() {
           <LanguageSwitcher />
           <ThemeToggle />
           <ModeSwitcher />
+          <UserMenu />
         </div>
       </nav>
 

@@ -1,4 +1,5 @@
 import { db } from './db';
+import { hashPassword } from '@/auth/password';
 import { UZ_LOCATIONS } from '@/design/real-locations';
 import { galleryFor, coverFor } from '@/design/property-images';
 import type { Property, PropertyCategory } from '@/domain/property-schema';
@@ -85,6 +86,30 @@ function rInt(a: number, b: number) { return Math.floor(Math.random() * (b - a +
 export async function seedRealWorkspace() {
   const count = await db.properties.count();
   if (count > 0) return;
+
+  // Demo users
+  const demos = [
+    { email: 'demo-owner@ijarabot.uz', name: 'Demo Owner', role: 'owner' as const, password: 'Owner1234' },
+    { email: 'demo-tenant@ijarabot.uz', name: 'Demo Tenant', role: 'tenant' as const, password: 'Tenant1234' },
+  ];
+  for (const d of demos) {
+    const exists = await db.users.where('email').equals(d.email).first();
+    if (!exists) {
+      const passwordHash = await hashPassword(d.password);
+      const id = uid();
+      await db.users.add({
+        id, email: d.email, name: d.name, passwordHash, role: d.role,
+        language: 'uz', createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(),
+        emailVerified: false,
+      });
+      if (d.role === 'owner') {
+        await db.ownerProfiles.add({ id: uid(), userId: id, name: d.name, description: '', lang: 'uz', createdAt: new Date().toISOString() });
+      } else {
+        await db.tenantProfiles.add({ id: uid(), userId: id, name: d.name, preferredLocations: [], categories: [], amenities: [], language: 'uz', createdAt: new Date().toISOString() });
+      }
+    }
+  }
+
 
   const owners = Array.from({ length: 15 }, (_, i) => ({
     id: uid(),

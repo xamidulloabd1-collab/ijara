@@ -10,11 +10,13 @@ import { ExportPropertyButtons } from '@/components/ExportButtons';
 import { FloorPlanViewer } from '@/components/FloorPlanViewer';
 import { PanoramaViewer } from '@/components/PanoramaViewer';
 import { useT } from '@/i18n/I18nProvider';
+import { useAuth } from '@/auth/AuthProvider';
 import { Reveal } from '@/components/Reveal';
 
 export default function PropertyDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
   const { t } = useT();
+  const { user, canEditProperty } = useAuth();
   const p = useLiveQuery(() => db.properties.get(id), [id]);
   const favorites = useLiveQuery(() => db.favorites.toArray(), []) ?? [];
   const isFav = favorites.some(f => f.propertyId === id);
@@ -161,6 +163,13 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
           }}>
             {isFav ? '♥ ' + t('property.saved') : '♡ ' + t('property.save')}
           </button>
+          {canEditProperty(p.ownerId) && (
+            <Link href={`/owner/properties/${p.id}/edit`} style={{
+              display: 'block', width: '100%', padding: '14px 20px', borderRadius: 12,
+              border: '1px solid #B68C5A', color: '#B68C5A', textAlign: 'center',
+              textDecoration: 'none', fontWeight: 600, marginBottom: 10,
+            }}>Tahrirlash</Link>
+          )}
           <button onClick={addCompare} style={{
             display: 'block', width: '100%', padding: '14px 20px', borderRadius: 12,
             border: '1px solid var(--border)', background: 'transparent', color: 'inherit',

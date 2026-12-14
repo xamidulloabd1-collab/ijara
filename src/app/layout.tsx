@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Cormorant_Garamond, Manrope } from 'next/font/google';
 import { Toaster } from 'sonner';
 import { I18nProvider } from '@/i18n/I18nProvider';
+import { AuthProvider } from '@/auth/AuthProvider';
 import './globals.css';
 
 const cormorant = Cormorant_Garamond({
@@ -27,8 +28,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="uz" className={`${cormorant.variable} ${manrope.variable}`}>
       <body>
         <I18nProvider>
-          {children}
-          <Toaster position="bottom-right" richColors />
+          <AuthProvider>
+            {children}
+            <Toaster position="bottom-right" richColors />
+          </AuthProvider>
         </I18nProvider>
         <script dangerouslySetInnerHTML={{__html: `
           try {

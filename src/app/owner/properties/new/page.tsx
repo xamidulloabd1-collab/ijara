@@ -5,6 +5,8 @@ import { db } from '@/persistence/db';
 import { toast } from 'sonner';
 import type { Property, PropertyCategory } from '@/domain/property-schema';
 import { useT } from '@/i18n/I18nProvider';
+import { useAuth } from '@/auth/AuthProvider';
+import { AuthGuard } from '@/components/AuthGuard';
 
 const CATEGORIES: PropertyCategory[] = [
   'apartment','studio','private_house','courtyard_house','villa','room',
@@ -15,6 +17,11 @@ const COMMERCIAL = new Set<PropertyCategory>(['office','shop','retail','warehous
 function uid() { return globalThis.crypto?.randomUUID?.() ?? Math.random().toString(36).slice(2); }
 
 export default function NewPropertyPage() {
+  return <AuthGuard requireRole="owner"><Inner /></AuthGuard>;
+}
+
+function Inner() {
+  const { user } = useAuth();
   const { t } = useT();
   const router = useRouter();
   const [form, setForm] = useState({
@@ -31,7 +38,7 @@ export default function NewPropertyPage() {
 
     const isComm = COMMERCIAL.has(form.category);
     const base = {
-      id: uid(), ownerId: 'local-owner',
+      id: uid(), ownerId: user?.id ?? 'unknown',
       title: form.title, description: form.description,
       category: form.category, country: 'UZ' as const,
       region: form.region, city: form.city,
