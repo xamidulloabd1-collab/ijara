@@ -12,7 +12,7 @@ export default function SavedPage() {
   const savedProps = properties.filter(p => favorites.some(f => f.propertyId === p.id));
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1440, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1440, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48, marginBottom: 24 }}>
         {t('saved.title')}
       </h1>
@@ -29,7 +29,7 @@ export default function SavedPage() {
           </Link>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 24 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 24 }}>
           {savedProps.map(p => (
             <Link key={p.id} href={`/properties/${p.id}`} style={{ textDecoration: 'none', color: 'inherit' }}>
               <article className="lift" style={{ background: 'var(--surface)', borderRadius: 16, overflow: 'hidden', border: '1px solid var(--border)' }}>

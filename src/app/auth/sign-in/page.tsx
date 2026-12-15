@@ -24,9 +24,9 @@ export default function SignInPage() {
   };
 
   return (
-    <main style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', padding: 40 }}>
+    <main style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', padding: 20 }}>
       <div className="animate-fade-up" style={{
-        width: '100%', maxWidth: 420, padding: 32, borderRadius: 20,
+        width: '100%', maxWidth: 420, padding: 24, borderRadius: 20,
         background: 'var(--surface)', border: '1px solid var(--border)',
         boxShadow: '0 24px 60px -20px rgba(23,60,53,0.25)',
       }}>

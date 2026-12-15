@@ -31,7 +31,7 @@ export default function ComparePage() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1600, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1600, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48, marginBottom: 8 }}>
         {t('compare.title')}
       </h1>
@@ -40,7 +40,7 @@ export default function ComparePage() {
       </p>
 
       {selected.length > 0 && (
-        <div className="animate-fade-up delay-2" style={{ overflowX: 'auto', marginBottom: 48 }}>
+        <div className="animate-fade-up delay-2 table-scroll" style={{ marginBottom: 48 }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', background: 'var(--surface)', borderRadius: 16, overflow: 'hidden' }}>
             <thead>
               <tr style={{ background: 'var(--bg)' }}>

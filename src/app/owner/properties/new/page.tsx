@@ -69,7 +69,7 @@ function Inner() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 900, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 900, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48 }}>{t('owner.newTitle')}</h1>
       <form onSubmit={submit} className="animate-fade-up delay-1" style={{ display: 'grid', gap: 16, marginTop: 24 }}>
         <F label={t('owner.titleLabel')}><input value={form.title} onChange={e => setForm({ ...form, title: e.target.value })} style={inputStyle} /></F>

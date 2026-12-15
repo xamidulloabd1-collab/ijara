@@ -3,11 +3,13 @@ import { useMemo, useState } from 'react';
 import { SCHEMATIC_UZ } from '@/domain/geo';
 import type { Property } from '@/domain/property-schema';
 import { formatMoney } from '@/domain/pricing';
+import { useT } from '@/i18n/I18nProvider';
 
 export function MapCanvas({ properties, onSelect }: {
   properties: Property[];
   onSelect?: (id: string) => void;
 }) {
+  const { t } = useT();
   const [selected, setSelected] = useState<string | null>(null);
 
   const bounds = useMemo(() => {
@@ -32,21 +34,20 @@ export function MapCanvas({ properties, onSelect }: {
 
   return (
     <div style={{
-      width: '100%', height: 640, borderRadius: 16, overflow: 'hidden',
+      width: '100%', height: 'clamp(320px, 50vh, 640px)', borderRadius: 16, overflow: 'hidden',
       background: 'linear-gradient(135deg, #D6E0D7 0%, #F5F0E7 100%)',
       position: 'relative', border: '1px solid var(--border)',
     }}>
       <div style={{
         position: 'absolute', top: 16, left: 16, zIndex: 10,
         background: 'rgba(245,240,231,0.92)', backdropFilter: 'blur(8px)',
-        padding: '8px 14px', borderRadius: 999, fontSize: 12, fontWeight: 600,
-        color: '#173C35', border: '1px solid #D6E0D7',
+        padding: '8px 14px', borderRadius: 999, fontSize: 11, fontWeight: 600,
+        color: '#173C35', border: '1px solid #D6E0D7', maxWidth: 'calc(100% - 32px)',
       }}>
-        Schematic map · approximate positions only (offline fallback)
+        {t('map.schematic')}
       </div>
 
       <svg viewBox="0 0 900 640" style={{ width: '100%', height: '100%', display: 'block' }}>
-        {/* Grid */}
         {[0,1,2,3,4,5,6,7,8].map(i => (
           <line key={`h${i}`} x1={0} x2={900} y1={i*80} y2={i*80} stroke="#173C35" strokeOpacity={0.06} strokeWidth={1} />
         ))}
@@ -54,19 +55,15 @@ export function MapCanvas({ properties, onSelect }: {
           <line key={`v${i}`} y1={0} y2={640} x1={i*80} x2={i*80} stroke="#173C35" strokeOpacity={0.06} strokeWidth={1} />
         ))}
 
-        {/* City labels */}
         {SCHEMATIC_UZ.map(c => {
           const { x, y } = project(c.lat, c.lng);
           return (
-            <g key={c.name}>
-              <text x={x} y={y + 22} textAnchor="middle" fontSize={11} fill="#173C35" opacity={0.5} fontWeight={600}>
-                {c.name}
-              </text>
-            </g>
+            <text key={c.name} x={x} y={y + 22} textAnchor="middle" fontSize={11} fill="#173C35" opacity={0.5} fontWeight={600}>
+              {c.name}
+            </text>
           );
         })}
 
-        {/* Property markers */}
         {properties.map(p => {
           const { x, y } = project(p.latitude, p.longitude);
           const active = selected === p.id;
@@ -74,8 +71,7 @@ export function MapCanvas({ properties, onSelect }: {
             <g key={p.id} style={{ cursor: 'pointer' }}
               onClick={() => { setSelected(p.id); onSelect?.(p.id); }}>
               <circle cx={x} cy={y} r={active ? 12 : 8}
-                fill={active ? '#B68C5A' : '#173C35'}
-                stroke="#F5F0E7" strokeWidth={2} />
+                fill={active ? '#B68C5A' : '#173C35'} stroke="#F5F0E7" strokeWidth={2} />
               {active && (
                 <g>
                   <rect x={x - 85} y={y - 48} width={170} height={34} rx={8} fill="#173C35" />
@@ -89,8 +85,7 @@ export function MapCanvas({ properties, onSelect }: {
         })}
       </svg>
 
-      {/* Legend */}
-      <div style={{
+      <div className="desktop-only" style={{
         position: 'absolute', bottom: 16, right: 16,
         background: 'rgba(245,240,231,0.92)', backdropFilter: 'blur(8px)',
         padding: '10px 14px', borderRadius: 12, fontSize: 11, color: '#173C35',
@@ -98,11 +93,11 @@ export function MapCanvas({ properties, onSelect }: {
       }}>
         <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <span style={{ width: 10, height: 10, borderRadius: 999, background: '#173C35', display: 'inline-block' }} />
-          Available
+          {t('map.available')}
         </span>
         <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
           <span style={{ width: 10, height: 10, borderRadius: 999, background: '#B68C5A', display: 'inline-block' }} />
-          Selected
+          {t('map.selected')}
         </span>
       </div>
     </div>

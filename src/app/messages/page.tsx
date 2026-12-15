@@ -49,11 +49,11 @@ export default function MessagesPage() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1200, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1200, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48, marginBottom: 8 }}>{t('messages.title')}</h1>
       <p className="animate-fade-up delay-1" style={{ color: 'var(--muted)', marginBottom: 24 }}>{t('messages.subtitle')}</p>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '300px 1fr', gap: 16, height: 600 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16, minHeight: 500 }}>
         <aside style={{ border: '1px solid var(--border)', borderRadius: 16, background: 'var(--surface)', padding: 12, overflowY: 'auto' }}>
           <h3 style={{ fontSize: 13, textTransform: 'uppercase', color: 'var(--muted)', margin: '0 0 8px' }}>{t('messages.conversations')}</h3>
           {conversations.length === 0 && <p style={{ fontSize: 13, color: 'var(--muted)' }}>{t('messages.empty')}</p>}

@@ -25,13 +25,13 @@ export default function OwnerAnalyticsPage() {
   }, {} as Record<string, number>);
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1440, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1440, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48 }}>
         {t('owner.analyticsTitle')}
       </h1>
 
       <div className="animate-fade-up delay-1" style={{
-        display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16,
+        display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: 16,
         margin: '24px 0 32px',
       }}>
         <Stat label={t('owner.totalProps')} value={properties.length} />
@@ -40,7 +40,7 @@ export default function OwnerAnalyticsPage() {
         <Stat label={t('owner.export') + ' · UZS'} value={formatMoney(totalValue)} />
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 24 }}>
         <Panel title={t('owner.byCategory')}>
           {Object.entries(byCategory).sort((a, b) => b[1] - a[1]).map(([cat, cnt]) => (
             <Bar key={cat} label={t(`categories.${cat}`)} value={cnt} max={Math.max(...Object.values(byCategory), 1)} />

@@ -16,7 +16,7 @@ import { Reveal } from '@/components/Reveal';
 export default function PropertyDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
   const { t } = useT();
-  const { user, canEditProperty } = useAuth();
+  const { canEditProperty } = useAuth();
   const p = useLiveQuery(() => db.properties.get(id), [id]);
   const favorites = useLiveQuery(() => db.favorites.toArray(), []) ?? [];
   const isFav = favorites.some(f => f.propertyId === id);
@@ -52,12 +52,12 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
   const hero = gallery[activeImg] || gallery[0];
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1200, margin: '0 auto' }}>
+    <main className="container" style={{ paddingTop: 32, paddingBottom: 32 }}>
       <Link href="/discover" style={{ color: 'var(--muted)', textDecoration: 'none', fontSize: 14 }}>
         ← {t('property.back')}
       </Link>
 
-      <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 56, margin: '24px 0 8px' }}>
+      <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 'clamp(36px, 5vw, 56px)', margin: '24px 0 8px' }}>
         {p.title}
       </h1>
       <p className="animate-fade-up delay-1" style={{ fontSize: 16, color: 'var(--muted)', marginBottom: 24 }}>
@@ -68,10 +68,10 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
       <Reveal>
         <div style={{ marginBottom: 40 }}>
           <div style={{ borderRadius: 16, overflow: 'hidden', marginBottom: 12 }}>
-            <img src={hero} alt={p.title} style={{ width: '100%', height: 480, objectFit: 'cover', display: 'block' }} />
+            <img src={hero} alt={p.title} style={{ width: '100%', height: 'clamp(280px, 40vw, 480px)', objectFit: 'cover', display: 'block' }} />
           </div>
           {gallery.length > 1 && (
-            <div style={{ display: 'flex', gap: 8, overflowX: 'auto' }}>
+            <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
               {gallery.map((img, i) => (
                 <button key={i} onClick={() => setActiveImg(i)} style={{
                   padding: 0, border: i === activeImg ? '2px solid #B68C5A' : '1px solid var(--border)',
@@ -86,7 +86,7 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
         </div>
       </Reveal>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: 40 }}>
+      <div className="responsive-grid-2" style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: 40 }}>
         <div>
           <Reveal>
             <h2 style={{ fontFamily: 'var(--font-editorial)', fontSize: 32, marginTop: 0 }}>{t('property.about')}</h2>
@@ -95,7 +95,7 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
 
           <Reveal>
             <h2 style={{ fontFamily: 'var(--font-editorial)', fontSize: 32, marginTop: 40 }}>{t('property.characteristics')}</h2>
-            <ul style={{ listStyle: 'none', padding: 0, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+            <ul style={{ listStyle: 'none', padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12 }}>
               <li><strong>{t('property.area')}:</strong> {p.areaTotal} m²</li>
               <li><strong>{t('property.city')}:</strong> {p.city}</li>
               {isR && p.rooms != null && <li><strong>{t('property.rooms')}:</strong> {p.rooms}</li>}
@@ -120,14 +120,14 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
 
           <Reveal>
             <h2 style={{ fontFamily: 'var(--font-editorial)', fontSize: 32, marginTop: 40 }}>{t('property.floorPlan')}</h2>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
+            <div className="responsive-grid-2" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
               <FloorPlanViewer src={p.images[0]} alt={t('property.floorPlan')} />
               <PanoramaViewer src={p.images[0]} title={t('property.virtualTour')} />
             </div>
           </Reveal>
         </div>
 
-        <aside style={{
+        <aside className="lift" style={{
           position: 'sticky', top: 24, alignSelf: 'start',
           padding: 24, borderRadius: 16, background: 'var(--surface)',
           border: '1px solid var(--border)',
@@ -163,13 +163,6 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
           }}>
             {isFav ? '♥ ' + t('property.saved') : '♡ ' + t('property.save')}
           </button>
-          {canEditProperty(p.ownerId) && (
-            <Link href={`/owner/properties/${p.id}/edit`} style={{
-              display: 'block', width: '100%', padding: '14px 20px', borderRadius: 12,
-              border: '1px solid #B68C5A', color: '#B68C5A', textAlign: 'center',
-              textDecoration: 'none', fontWeight: 600, marginBottom: 10,
-            }}>Tahrirlash</Link>
-          )}
           <button onClick={addCompare} style={{
             display: 'block', width: '100%', padding: '14px 20px', borderRadius: 12,
             border: '1px solid var(--border)', background: 'transparent', color: 'inherit',
@@ -177,6 +170,13 @@ export default function PropertyDetailPage({ params }: { params: Promise<{ id: s
           }}>
             + {t('property.compare')}
           </button>
+          {canEditProperty(p.ownerId) && (
+            <Link href={`/owner/properties/${p.id}/edit`} style={{
+              display: 'block', width: '100%', padding: '14px 20px', borderRadius: 12,
+              border: '1px solid #B68C5A', color: '#B68C5A', textAlign: 'center',
+              textDecoration: 'none', fontWeight: 600, marginBottom: 10,
+            }}>Tahrirlash</Link>
+          )}
           <div style={{ marginTop: 12 }}>
             <p style={{ fontSize: 12, color: 'var(--muted)', margin: '0 0 8px' }}>{t('property.export')}:</p>
             <ExportPropertyButtons property={p} />

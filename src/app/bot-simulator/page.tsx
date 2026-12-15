@@ -138,7 +138,7 @@ export default function BotSimulatorPage() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 560, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 560, margin: '0 auto' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 16 }}>
         <h1 style={{ fontFamily: 'var(--font-editorial)', fontSize: 32, margin: 0 }}>Telegram Simulator</h1>
         <button onClick={() => { setMsgs([{ from: 'bot', text: 'Sessiya tozalandi. /start' }]); setState('idle'); setCtx({}); }}

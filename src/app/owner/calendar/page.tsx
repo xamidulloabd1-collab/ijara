@@ -50,7 +50,7 @@ export default function CalendarPage() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1200, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1200, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48 }}>
         {t('calendar.title')}
       </h1>

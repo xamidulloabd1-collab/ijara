@@ -96,3 +96,62 @@ body {
   }
   .lift, .image-zoom { transition: none !important; }
 }
+
+/* ============ RESPONSIVE UTILITIES ============ */
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+@media (max-width: 768px) {
+  .container { padding: 0 16px; }
+}
+
+/* Hide desktop-only elements on mobile */
+@media (max-width: 768px) {
+  .desktop-only { display: none !important; }
+}
+@media (min-width: 769px) {
+  .mobile-only { display: none !important; }
+}
+
+/* Mobile bottom nav spacing */
+@media (max-width: 768px) {
+  body { padding-bottom: 72px; }
+}
+
+/* Prevent horizontal overflow */
+html, body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+
+/* Stack grids on mobile */
+@media (max-width: 768px) {
+  .responsive-grid-2 { grid-template-columns: 1fr !important; }
+  .responsive-grid-3 { grid-template-columns: 1fr !important; }
+  .responsive-grid-4 { grid-template-columns: 1fr 1fr !important; }
+}
+@media (max-width: 480px) {
+  .responsive-grid-4 { grid-template-columns: 1fr !important; }
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  h1 { font-size: clamp(32px, 8vw, 48px) !important; }
+}
+
+/* Touch targets */
+@media (max-width: 768px) {
+  button, a { min-height: 44px; }
+}
+
+/* Map/list split → stack on mobile */
+@media (max-width: 1024px) {
+  .split-view { grid-template-columns: 1fr !important; }
+}
+
+/* Horizontal scroll tables */
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}

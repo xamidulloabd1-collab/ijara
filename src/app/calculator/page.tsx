@@ -7,7 +7,7 @@ import { useT } from '@/i18n/I18nProvider';
 export default function CalculatorPage() {
   const { t } = useT();
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1200, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1200, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48 }}>{t('calculator.title')}</h1>
       <Suspense fallback={<div style={{ marginTop: 32, color: 'var(--muted)' }}>{t('actions.loading')}</div>}>
         <Inner />
@@ -31,7 +31,7 @@ function Inner() {
   }), [rent, months, deposit, commission, utils]);
 
   return (
-    <div className="animate-fade-up delay-1" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 32, marginTop: 32 }}>
+    <div className="animate-fade-up delay-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 32, marginTop: 32 }}>
       <div style={{ display: 'grid', gap: 16 }}>
         <Field label={t('calculator.monthlyRent')} value={rent} onChange={setRent} step={500_000} />
         <Field label={t('calculator.duration')} value={months} onChange={setMonths} step={1} />

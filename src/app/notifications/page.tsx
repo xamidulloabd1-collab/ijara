@@ -17,7 +17,7 @@ export default function NotificationsPage() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 900, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 900, margin: '0 auto' }}>
       <div className="animate-fade-up" style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 24 }}>
         <h1 style={{ fontFamily: 'var(--font-editorial)', fontSize: 48, margin: 0 }}>{t('notifications.title')}</h1>
         <button onClick={markAllRead} style={{

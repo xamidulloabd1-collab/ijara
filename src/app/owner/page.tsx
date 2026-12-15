@@ -27,7 +27,7 @@ function OwnerInner() {
   const myProperties = allProperties.filter(p => p.ownerId === user?.id);
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1440, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1440, margin: '0 auto' }}>
       <div className="animate-fade-up" style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 24, gap: 12, flexWrap: 'wrap' }}>
         <h1 style={{ fontFamily: 'var(--font-editorial)', fontSize: 48, margin: 0 }}>{t('owner.title')}</h1>
         <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
@@ -48,7 +48,7 @@ function OwnerInner() {
         </p>
       </div>
 
-      <div className="animate-fade-up delay-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16, marginBottom: 40 }}>
+      <div className="animate-fade-up delay-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: 16, marginBottom: 40 }}>
         <Stat label="Mening e’lonlarim" value={myProperties.length} />
         <Stat label="Mavjud" value={myProperties.filter(p => p.status === 'available').length} />
         <Stat label="Mulk egalari" value={owners.length} />
@@ -66,7 +66,7 @@ function OwnerInner() {
           }}>Birinchi e’lonni yarating →</Link>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 20 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
           {myProperties.map(p => (
             <Link key={p.id} href={`/properties/${p.id}`} style={{ textDecoration: 'none', color: 'inherit' }}>
               <div className="lift" style={{ padding: 16, borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)' }}>

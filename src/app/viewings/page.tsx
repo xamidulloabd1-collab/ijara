@@ -12,7 +12,7 @@ function uid() { return globalThis.crypto?.randomUUID?.() ?? Math.random().toStr
 
 export default function ViewingsPage() {
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 1200, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1200, margin: '0 auto' }}>
       <Suspense fallback={<p>Loading…</p>}>
         <ViewingsInner />
       </Suspense>
@@ -79,7 +79,7 @@ function ViewingsInner() {
       <form onSubmit={submit} className="animate-fade-up delay-1" style={{
         padding: 24, borderRadius: 16, background: 'var(--surface)',
         border: '1px solid var(--border)', marginBottom: 32,
-        display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 1fr auto', gap: 12, alignItems: 'end',
+        display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 12, alignItems: 'end',
       }}>
         <label style={{ display: 'grid', gap: 6 }}>
           <span style={{ fontSize: 13, color: 'var(--muted)' }}>{t('viewings.property')}</span>

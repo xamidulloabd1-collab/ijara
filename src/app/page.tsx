@@ -1,11 +1,11 @@
 'use client';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Search, MapPin, Home, Wallet } from 'lucide-react';
+import { Search, MapPin, Home, Wallet, Menu } from 'lucide-react';
 import { seedRealWorkspace } from '@/persistence/real-seed';
 import { ThemeToggle } from '@/components/ThemeToggle';
-import { UserMenu } from '@/components/UserMenu';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { UserMenu } from '@/components/UserMenu';
 import { Reveal } from '@/components/Reveal';
 import { useT } from '@/i18n/I18nProvider';
 
@@ -14,6 +14,7 @@ export default function LandingPage() {
   const [city, setCity] = useState('');
   const [type, setType] = useState('');
   const [budget, setBudget] = useState('');
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => { seedRealWorkspace().catch(console.error); }, []);
 
@@ -22,7 +23,7 @@ export default function LandingPage() {
       {/* Nav */}
       <nav style={{
         position: 'sticky', top: 0, zIndex: 50,
-        padding: '20px 40px', display: 'flex', alignItems: 'center',
+        padding: '16px 40px', display: 'flex', alignItems: 'center',
         justifyContent: 'space-between',
         background: 'color-mix(in srgb, var(--bg) 92%, transparent)',
         backdropFilter: 'blur(12px)',
@@ -34,27 +35,30 @@ export default function LandingPage() {
             {t('brand')}
           </span>
         </Link>
-        <div style={{ display: 'flex', gap: 24, fontSize: 14, fontWeight: 500 }}>
+
+        {/* Desktop nav links */}
+        <div className="desktop-only" style={{ display: 'flex', gap: 24, fontSize: 14, fontWeight: 500 }}>
           <Link href="/discover" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.discover')}</Link>
           <Link href="/map" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.map')}</Link>
           <Link href="/saved" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.saved')}</Link>
           <Link href="/compare" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.compare')}</Link>
           <Link href="/messages" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.messages')}</Link>
           <Link href="/owner" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.owners')}</Link>
-          <Link href="/bot-simulator" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.telegram')}</Link>
           <Link href="/settings" style={{ textDecoration: 'none', color: 'inherit' }}>{t('nav.settings')}</Link>
         </div>
+
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
-          <LanguageSwitcher />
-          <ThemeToggle />
-          <ModeSwitcher />
+          <div className="desktop-only" style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+            <LanguageSwitcher />
+            <ThemeToggle />
+          </div>
           <UserMenu />
         </div>
       </nav>
 
       {/* Hero */}
-      <section style={{ padding: '80px 40px 60px', maxWidth: 1440, margin: '0 auto' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1.1fr 1fr', gap: 60, alignItems: 'center' }}>
+      <section className="container" style={{ paddingTop: 80, paddingBottom: 60 }}>
+        <div className="responsive-grid-2" style={{ display: 'grid', gridTemplateColumns: '1.1fr 1fr', gap: 60, alignItems: 'center' }}>
           <div className="animate-fade-up">
             <p style={{ textTransform: 'uppercase', letterSpacing: '0.2em', fontSize: 12, color: '#B68C5A', marginBottom: 24 }}>
               {t('hero.eyebrow')}
@@ -72,7 +76,7 @@ export default function LandingPage() {
             <p style={{ marginTop: 28, fontSize: 18, lineHeight: 1.6, maxWidth: 520, color: 'var(--fg)' }}>
               {t('hero.subtitle')}
             </p>
-            <div style={{ marginTop: 40, display: 'flex', gap: 16 }} className="animate-fade-up delay-2">
+            <div style={{ marginTop: 40, display: 'flex', gap: 16, flexWrap: 'wrap' }} className="animate-fade-up delay-2">
               <Link href="/discover" className="lift" style={{
                 padding: '16px 32px', borderRadius: 999,
                 background: '#173C35', color: '#F5F0E7',
@@ -99,7 +103,7 @@ export default function LandingPage() {
             }} className="lift">
               <img
                 src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&h=1500&q=80"
-                alt="Editorial architectural photograph — modern villa with pool"
+                alt="Modern villa"
                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 loading="lazy"
               />
@@ -109,10 +113,10 @@ export default function LandingPage() {
                 padding: 20, borderRadius: 12, color: '#F5F0E7',
               }}>
                 <p style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.2em', color: '#B68C5A', margin: 0 }}>
-                  Featured Sample
+                  {t('hero.featured')}
                 </p>
                 <p style={{ fontFamily: 'var(--font-editorial)', fontSize: 24, margin: '6px 0 0' }}>
-                  Modern villa, Toshkent
+                  {t('hero.featuredTitle')}
                 </p>
               </div>
             </div>
@@ -127,7 +131,7 @@ export default function LandingPage() {
             boxShadow: '0 24px 60px -20px rgba(23,60,53,0.25)',
             display: 'grid', gridTemplateColumns: '1fr 1fr 1fr auto',
             gap: 4,
-          }}>
+          }} className="responsive-grid-2">
             <SearchField icon={<MapPin size={18} />} label={t('search.location')} value={city} onChange={setCity} placeholder={t('search.locationPh')} />
             <SearchField icon={<Home size={18} />} label={t('search.category')} value={type} onChange={setType} placeholder={t('search.categoryPh')} />
             <SearchField icon={<Wallet size={18} />} label={t('search.budget')} value={budget} onChange={setBudget} placeholder={t('search.budgetPh')} />
@@ -136,7 +140,7 @@ export default function LandingPage() {
                 padding: '20px 32px', borderRadius: 12,
                 background: '#173C35', color: '#F5F0E7',
                 textDecoration: 'none', fontWeight: 600,
-                display: 'flex', alignItems: 'center', gap: 8,
+                display: 'flex', alignItems: 'center', gap: 8, justifyContent: 'center',
               }}>
               <Search size={18} /> {t('search.cta')}
             </Link>
@@ -144,11 +148,11 @@ export default function LandingPage() {
         </Reveal>
 
         {/* Feature cards */}
-        <div style={{ marginTop: 80, display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 24 }}>
+        <div className="responsive-grid-3" style={{ marginTop: 80, display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 24 }}>
           {[
-            { title: t('nav.discover'), desc: '120+ real listings across 45+ cities', href: '/discover' },
-            { title: t('nav.map'), desc: 'Interactive map with approximate locations', href: '/map' },
-            { title: t('nav.telegram'), desc: 'Full-featured bot simulator', href: '/bot-simulator' },
+            { title: t('hero.card1Title'), desc: t('hero.card1Desc'), href: '/discover' },
+            { title: t('hero.card2Title'), desc: t('hero.card2Desc'), href: '/map' },
+            { title: t('hero.card3Title'), desc: t('hero.card3Desc'), href: '/bot-simulator' },
           ].map((f, i) => (
             <Reveal key={f.title} delay={i * 120}>
               <Link href={f.href} className="lift" style={{
@@ -168,7 +172,7 @@ export default function LandingPage() {
         marginTop: 80, padding: '40px', borderTop: '1px solid var(--border)',
         fontSize: 13, textAlign: 'center', color: 'var(--muted)',
       }}>
-        IjaraBot · Startup 023/040 · Fictional demo workspace · Local-only data
+        {t('hero.footer')}
       </footer>
     </main>
   );
@@ -187,23 +191,7 @@ function SearchField({ icon, label, value, onChange, placeholder }: any) {
       </span>
       <input value={value} onChange={e => onChange(e.target.value)} placeholder={placeholder}
         style={{ border: 0, background: 'transparent', fontSize: 15, fontWeight: 500,
-          color: 'var(--fg)', outline: 'none', fontFamily: 'inherit' }} />
+          color: 'var(--fg)', outline: 'none', fontFamily: 'inherit', width: '100%' }} />
     </label>
-  );
-}
-
-function ModeSwitcher() {
-  const { t } = useT();
-  return (
-    <div style={{ display: 'flex', gap: 4, padding: 4, borderRadius: 999, background: 'var(--bg)', border: '1px solid var(--border)' }}>
-      <Link href="/discover" style={{
-        padding: '6px 12px', borderRadius: 999, background: '#173C35', color: '#F5F0E7',
-        textDecoration: 'none', fontSize: 12, fontWeight: 600,
-      }}>{t('nav.tenant')}</Link>
-      <Link href="/owner" style={{
-        padding: '6px 12px', borderRadius: 999,
-        textDecoration: 'none', fontSize: 12, fontWeight: 600, color: 'var(--fg)',
-      }}>{t('nav.owner')}</Link>
-    </div>
   );
 }

@@ -32,7 +32,7 @@ export default function SettingsPage() {
   };
 
   return (
-    <main style={{ padding: '32px 40px', maxWidth: 900, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 900, margin: '0 auto' }}>
       <h1 className="animate-fade-up" style={{ fontFamily: 'var(--font-editorial)', fontSize: 48 }}>{t('settings.title')}</h1>
 
       <section className="animate-fade-up delay-1" style={{ marginTop: 32, padding: 24, borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)' }}>

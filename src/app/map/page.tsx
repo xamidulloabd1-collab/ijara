@@ -14,9 +14,9 @@ export default function MapPage() {
   const sel = visible.find(p => p.id === selected);
 
   return (
-    <main style={{ padding: '24px 40px', maxWidth: 1600, margin: '0 auto' }}>
+    <main style={{ padding: '24px 16px', maxWidth: 1600, margin: '0 auto' }}>
       <h1 style={{ fontFamily: 'var(--font-editorial)', fontSize: 40, marginBottom: 20 }}>Map</h1>
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 360px', gap: 20 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 20 }}>
         <MapCanvas properties={visible} onSelect={setSelected} />
         <aside style={{ display: 'grid', gap: 12, maxHeight: 600, overflowY: 'auto' }}>
           {visible.slice(0, 30).map(p => (
